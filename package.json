@@ -33,26 +33,33 @@
     ],
     "win": {
       "icon": "assets/icon.ico",
-      "target": ["nsis", "portable"]
+      "target": [
+        "nsis",
+        "portable"
+      ]
     },
     "mac": {
       "icon": "assets/icon.png",
-      "target": ["dmg"]
+      "target": [
+        "dmg"
+      ]
     },
     "linux": {
       "icon": "assets/icon.png",
-      "target": ["AppImage"]
+      "target": [
+        "AppImage"
+      ]
     }
   },
   "dependencies": {
+    "@fastify/static": "^11.0.0",
     "@modelcontextprotocol/sdk": "^1.12.0",
-    "express": "^5.1.0",
+    "fastify": "^5.12.8",
     "ssh2": "^1.16.0",
     "ws": "^8.18.1",
     "zod": "^3.24.2"
   },
   "devDependencies": {
-    "@types/express": "^5.0.1",
     "@types/node": "^22.15.0",
     "@types/ssh2": "^1.15.0",
     "@types/ws": "^8.18.1",
