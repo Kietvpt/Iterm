@@ -4,7 +4,6 @@ import {
   Minus,
   PanelLeft,
   Square,
-  Terminal as TerminalIcon,
   X,
 } from 'lucide-react';
 import type { Locale } from '../i18n';
@@ -72,7 +71,11 @@ export const TitleBar: React.FC<TitleBarProps> = ({
       {/* LEFT: App Icon + Antigravity-style Menus */}
       <div className="ide-titlebar-left" ref={menuRef}>
         <div className="ide-app-icon">
-          <TerminalIcon size={14} color="var(--accent)" />
+          <img
+            src="/logo.png"
+            alt="Iterm"
+            style={{ width: 18, height: 18, borderRadius: 4, display: 'block' }}
+          />
         </div>
 
         <div className="ide-menu-wrap">

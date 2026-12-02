@@ -27,15 +27,20 @@
       "dist/**/*",
       "ui/dist/**/*",
       "src/desktop/preload.cjs",
+      "assets/icon.ico",
+      "assets/icon.png",
       "package.json"
     ],
     "win": {
+      "icon": "assets/icon.ico",
       "target": ["nsis", "portable"]
     },
     "mac": {
+      "icon": "assets/icon.png",
       "target": ["dmg"]
     },
     "linux": {
+      "icon": "assets/icon.png",
       "target": ["AppImage"]
     }
   },

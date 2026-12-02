@@ -114,6 +114,7 @@ async function bootstrapDesktopApp(): Promise<void> {
     minWidth: 1024,
     minHeight: 680,
     title: 'Iterm — Zero-Trust Linux & AI Agent Control App',
+    icon: path.join(projectRoot, 'assets', process.platform === 'win32' ? 'icon.ico' : 'icon.png'),
     backgroundColor: '#10131a',
     frame: false,
     autoHideMenuBar: true,
