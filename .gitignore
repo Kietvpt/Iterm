@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+ui/node_modules/
+
+# Build outputs
+dist/
+ui/dist/
+release/
+
+# Local runtime data, SQLite databases, and encrypted vaults (NEVER COMMIT)
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Secrets, environment files, and SSH keys (NEVER COMMIT)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+known_hosts
+
+# Local agent & workspace state (NEVER COMMIT)
+.aevum/
+.agents/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
