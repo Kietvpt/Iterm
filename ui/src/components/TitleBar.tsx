@@ -72,9 +72,9 @@ export const TitleBar: React.FC<TitleBarProps> = ({
       <div className="ide-titlebar-left" ref={menuRef}>
         <div className="ide-app-icon">
           <img
-            src="/logo.png"
+            src="/logo.svg"
             alt="Iterm"
-            style={{ width: 18, height: 18, borderRadius: 4, display: 'block' }}
+            style={{ width: 20, height: 20, display: 'block' }}
           />
         </div>
 
